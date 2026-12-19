@@ -29,7 +29,6 @@ public sealed class AtmosMonitoringConsoleBoundUserInterface : BoundUserInterfac
         _menu?.UpdateUI(xform?.Coordinates, castState.AtmosNetworks);
     }
 
-    [System.Obsolete("This override is obsolete.")]
     protected override void Dispose(bool disposing)
     {
         base.Dispose(disposing);

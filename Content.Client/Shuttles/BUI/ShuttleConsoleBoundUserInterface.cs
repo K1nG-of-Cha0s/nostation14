@@ -63,7 +63,6 @@ public sealed class ShuttleConsoleBoundUserInterface : BoundUserInterface
         });
     }
 
-    [System.Obsolete("This override is obsolete.")]
     protected override void Dispose(bool disposing)
     {
         base.Dispose(disposing);

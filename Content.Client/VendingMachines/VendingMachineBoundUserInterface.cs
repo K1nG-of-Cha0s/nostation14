@@ -64,7 +64,6 @@ public sealed class VendingMachineBoundUserInterface(EntityUid owner, Enum uiKey
         SendPredictedMessage(new VendingMachineEjectMessage(selectedItem.Type, selectedItem.ID));
     }
 
-    [System.Obsolete("This override is obsolete.")]
     protected override void Dispose(bool disposing)
     {
         base.Dispose(disposing);

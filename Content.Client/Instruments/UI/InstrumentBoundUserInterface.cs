@@ -110,7 +110,6 @@ public sealed partial class InstrumentBoundUserInterface : BoundUserInterface
         _bandSource.Populate(entities);
     }
 
-    [System.Obsolete("This override is obsolete.")]
     protected override void Dispose(bool disposing)
     {
         base.Dispose(disposing);
