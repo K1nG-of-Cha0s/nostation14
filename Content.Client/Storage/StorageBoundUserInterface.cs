@@ -51,6 +51,7 @@ public sealed class StorageBoundUserInterface : BoundUserInterface
         _window = null;
     }
 
+    [System.Obsolete("This override is obsolete.")]
     protected override void Dispose(bool disposing)
     {
         base.Dispose(disposing);

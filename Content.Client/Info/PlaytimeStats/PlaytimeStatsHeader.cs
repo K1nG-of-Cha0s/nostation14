@@ -73,6 +73,7 @@ public sealed partial class PlaytimeStatsHeader : Control
         HeaderClicked(args, Header.Playtime);
     }
 
+    [System.Obsolete("This override is obsolete.")]
     protected override void Dispose(bool disposing)
     {
         base.Dispose(disposing);

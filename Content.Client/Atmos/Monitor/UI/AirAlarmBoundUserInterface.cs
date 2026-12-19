@@ -70,6 +70,7 @@ public sealed class AirAlarmBoundUserInterface : BoundUserInterface
         _window.UpdateState(cast);
     }
 
+    [System.Obsolete("This override is obsolete.")]
     protected override void Dispose(bool disposing)
     {
         base.Dispose(disposing);

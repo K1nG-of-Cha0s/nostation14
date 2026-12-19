@@ -116,6 +116,7 @@ public abstract class CartridgeLoaderBoundUserInterface : BoundUserInterface
 
     protected abstract void UpdateAvailablePrograms(List<(EntityUid, CartridgeComponent)> programs);
 
+    [System.Obsolete("This override is obsolete.")]
     protected override void Dispose(bool disposing)
     {
         base.Dispose(disposing);

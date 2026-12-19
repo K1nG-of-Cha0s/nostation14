@@ -31,6 +31,7 @@ namespace Content.Client.Wires.UI
             SendMessage(new WiresActionMessage(id, action));
         }
 
+        [System.Obsolete("This override is obsolete.")]
         protected override void Dispose(bool disposing)
         {
             base.Dispose(disposing);

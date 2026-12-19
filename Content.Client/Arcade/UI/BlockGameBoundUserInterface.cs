@@ -65,6 +65,7 @@ public sealed class BlockGameBoundUserInterface : BoundUserInterface
         SendMessage(new BlockGameMessages.BlockGamePlayerActionMessage(action));
     }
 
+    [System.Obsolete("This override is obsolete.")]
     protected override void Dispose(bool disposing)
     {
         base.Dispose(disposing);

@@ -52,6 +52,7 @@ public sealed partial class MeleeSpeechBoundUserInterface : BoundUserInterface
         _window.SetCurrentBattlecry(cast.CurrentBattlecry);
     }
 
+    [System.Obsolete("This override is obsolete.")]
     protected override void Dispose(bool disposing)
     {
         base.Dispose(disposing);

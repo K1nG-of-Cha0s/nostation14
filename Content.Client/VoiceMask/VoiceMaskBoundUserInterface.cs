@@ -55,6 +55,7 @@ public sealed partial class VoiceMaskBoundUserInterface : BoundUserInterface
         _window.UpdateState(cast.Name, cast.Verb, cast.Active, cast.AccentHide, cast.TitleText);
     }
 
+    [System.Obsolete("This override is obsolete.")]
     protected override void Dispose(bool disposing)
     {
         base.Dispose(disposing);

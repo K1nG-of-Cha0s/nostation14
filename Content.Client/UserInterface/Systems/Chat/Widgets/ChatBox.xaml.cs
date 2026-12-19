@@ -211,6 +211,7 @@ public partial class ChatBox : UIWidget, IEntityLinkClickHandler
         _controller.NotifyChatFocus(false);
     }
 
+    [System.Obsolete("This override is obsolete.")]
     protected override void Dispose(bool disposing)
     {
         base.Dispose(disposing);

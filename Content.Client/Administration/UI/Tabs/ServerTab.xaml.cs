@@ -78,6 +78,7 @@ namespace Content.Client.Administration.UI.Tabs
             AfkConfirmTimeout.PlaceHolder = value.ToString(CultureInfo.InvariantCulture);
         }
 
+        [System.Obsolete("This override is obsolete.")]
         protected override void Dispose(bool disposing)
         {
             base.Dispose(disposing);

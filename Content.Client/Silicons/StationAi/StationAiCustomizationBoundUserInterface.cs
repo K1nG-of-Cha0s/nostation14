@@ -28,6 +28,7 @@ public sealed class StationAiCustomizationBoundUserInterface : BoundUserInterfac
         SendPredictedMessage(new StationAiCustomizationMessage(groupProtoId, customizationProtoId));
     }
 
+    [System.Obsolete("This override is obsolete.")]
     protected override void Dispose(bool disposing)
     {
         base.Dispose(disposing);

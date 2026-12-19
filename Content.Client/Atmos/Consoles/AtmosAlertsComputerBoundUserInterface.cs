@@ -38,6 +38,7 @@ public sealed class AtmosAlertsComputerBoundUserInterface : BoundUserInterface
         SendMessage(new AtmosAlertsComputerDeviceSilencedMessage(netEntity, silenceDevice));
     }
 
+    [System.Obsolete("This override is obsolete.")]
     protected override void Dispose(bool disposing)
     {
         base.Dispose(disposing);
