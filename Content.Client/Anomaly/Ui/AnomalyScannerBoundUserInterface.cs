@@ -38,7 +38,6 @@ public sealed class AnomalyScannerBoundUserInterface : BoundUserInterface
         _menu.UpdateMenu();
     }
 
-    [System.Obsolete("This override is obsolete.")]
     protected override void Dispose(bool disposing)
     {
         base.Dispose(disposing);

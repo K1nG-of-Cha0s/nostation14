@@ -192,7 +192,6 @@ namespace Content.Server.Entry
             }
         }
 
-        [System.Obsolete("This override is obsolete.")]
         protected override void Dispose(bool disposing)
         {
             var dest = _cfg.GetCVar(CCVars.DestinationFile);
