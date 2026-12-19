@@ -208,6 +208,7 @@ public sealed partial class AdminNotesControl : Control
         NewNoteButton.Disabled = !create;
     }
 
+    [System.Obsolete("This override is obsolete.")]
     protected override void Dispose(bool disposing)
     {
         base.Dispose(disposing);

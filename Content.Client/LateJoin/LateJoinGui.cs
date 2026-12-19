@@ -330,6 +330,7 @@ namespace Content.Client.LateJoin
             }
         }
 
+        [System.Obsolete("This override is obsolete.")]
         protected override void Dispose(bool disposing)
         {
             base.Dispose(disposing);

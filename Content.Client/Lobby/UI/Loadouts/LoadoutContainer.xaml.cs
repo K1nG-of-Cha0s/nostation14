@@ -57,6 +57,7 @@ public sealed partial class LoadoutContainer : BoxContainer
         }
     }
 
+    [System.Obsolete("This override is obsolete.")]
     protected override void Dispose(bool disposing)
     {
         base.Dispose(disposing);

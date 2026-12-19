@@ -20,6 +20,7 @@ public sealed class NodeScannerBoundUserInterface(EntityUid owner, Enum uiKey) :
     }
 
     /// <inheritdoc />
+    [System.Obsolete("This override is obsolete.")]
     protected override void Dispose(bool disposing)
     {
         base.Dispose(disposing);

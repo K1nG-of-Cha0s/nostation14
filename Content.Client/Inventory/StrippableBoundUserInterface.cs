@@ -122,6 +122,7 @@ namespace Content.Client.Inventory
                 ("ownerName", Identity.Name(Owner, EntMan)));
         }
 
+        [System.Obsolete("This override is obsolete.")]
         protected override void Dispose(bool disposing)
         {
             if (!disposing)

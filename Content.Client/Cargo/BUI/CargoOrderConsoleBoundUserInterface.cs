@@ -145,6 +145,7 @@ namespace Content.Client.Cargo.BUI
             Populate(cState.Orders);
         }
 
+        [System.Obsolete("This override is obsolete.")]
         protected override void Dispose(bool disposing)
         {
             base.Dispose(disposing);

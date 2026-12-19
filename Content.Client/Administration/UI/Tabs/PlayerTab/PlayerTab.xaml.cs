@@ -102,6 +102,7 @@ public sealed partial class PlayerTab : Control
         RefreshPlayerList(_players);
     }
 
+    [System.Obsolete("This override is obsolete.")]
     protected override void Dispose(bool disposing)
     {
         base.Dispose(disposing);

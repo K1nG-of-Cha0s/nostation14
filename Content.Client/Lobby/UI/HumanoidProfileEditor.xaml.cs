@@ -415,6 +415,7 @@ namespace Content.Client.Lobby.UI
             SetDirty();
         }
 
+        [System.Obsolete("This override is obsolete.")]
         protected override void Dispose(bool disposing)
         {
             base.Dispose(disposing);

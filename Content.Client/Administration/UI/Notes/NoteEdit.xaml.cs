@@ -345,6 +345,7 @@ public sealed partial class NoteEdit : FancyWindow
         return true;
     }
 
+    [System.Obsolete("This override is obsolete.")]
     protected override void Dispose(bool disposing)
     {
         base.Dispose(disposing);

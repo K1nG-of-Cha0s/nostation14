@@ -49,6 +49,7 @@ namespace Content.Client.Access.UI
             _window.OpenCentered();
         }
 
+        [System.Obsolete("This override is obsolete.")]
         protected override void Dispose(bool disposing)
         {
             base.Dispose(disposing);
