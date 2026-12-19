@@ -1,8 +1,6 @@
-<p align="center"> <img alt="Macrocosm" src="https://github.com/syndicate-ss14/macrocosm/blob/master/Resources/Textures/_MACRO/Logo/logo.png" /></p></div>
+<p align="center"> <img alt="Macrocosm" src="https://github.com/syndicate-ss14/macrocosm/blob/master/Resources/Textures/_MACRO/Logo/logo.pn" /></p></div>
 
-Macrocosm is a shared development repository for Space Station 14, a remake of SS13 that runs on [Robust Toolbox](https://github.com/space-wizards/RobustToolbox), a homegrown engine written in C#.
-
-The primary purpose of Macrocosm is to collate content from member communities (Microcosms) to facilitate ease of development and share content that is universally desired or that requires a larger maintenance burden.
+nostation has nostation. it's SS14 but under a different name. no name. 
 
 ## Links
 
